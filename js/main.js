@@ -68,7 +68,9 @@ function loadFooter() {
       <div class="footer-grid">
         <div class="footer-brand">
           <div class="navbar-brand" style="margin-bottom: 15px;"><img src="image/logo.png" class="logo">Tree-Mendous Campus</div>
-          <p>Together We document all trees present in the Jay Pritzker Academy Campus.</p>
+          <p>Together we document trees present in Jay Pritzker Academy Campus.</p>
+        </div>
+        <div class="footer-contact">
         </div>
         <div class="footer-links">
           <h4>Navigate</h4>
@@ -78,17 +80,6 @@ function loadFooter() {
             <li><a href="map.html">Map</a></li>
             <li><a href="about.html">About Us</a></li>
             <li><a href="citation.html">Citation</a></li>
-          </ul>
-        </div>
-        <div class="footer-links">
-          <h4>Contact</h4>
-          <ul>
-            <li><a href="#">suylising@jpa.org.kh</a></li>
-            <li><a href="#">loeunreaksmey@jpa.org.kh</a></li>
-            <li><a href="#">soatsangaukannika@jpa.org.kh</a></li>
-            <li><a href="#">sokhasodanet@jpa.org.kh</a></li>
-            <li><a href="#">seartetvannnita@jpa.org.kh</a></li>
-            <li><a href="#">helgajoshua@jpa.org.kh</a></li>
           </ul>
         </div>
       </div>
