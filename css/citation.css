@@ -1,0 +1,35 @@
+/* Citation search intentionally mirrors the catalogue search control. */
+.citation-page-hero{padding-bottom:78px}
+.citation-page-hero:before{content:"";position:absolute;width:420px;height:420px;left:-170px;top:-260px;border:1px solid #ffffff18;border-radius:50%;box-shadow:0 0 0 38px #ffffff08,0 0 0 82px #ffffff05;pointer-events:none}
+.citation-tools{max-width:1240px;margin:-1px auto 0;padding:28px 5% 18px;position:relative;z-index:2;display:flex;justify-content:center}
+.citation-tools .search-box{display:flex;align-items:center;gap:12px;max-width:650px;width:100%;height:56px;padding:0 20px;background:#fff;border:1px solid var(--line);border-radius:40px;box-shadow:0 8px 22px #173d2b0a;transition:border-color .2s,box-shadow .2s}
+.citation-tools .search-box:focus-within{border-color:var(--sage);box-shadow:0 0 0 4px #a8bd9128,0 8px 22px #173d2b0a}
+.citation-tools .search-box>span{flex:0 0 auto;font-size:1.55rem;line-height:1;color:var(--leaf)}
+.citation-tools .search-box input{display:block;min-width:0;width:100%;height:100%;padding:0;border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-size:15px;box-shadow:none;appearance:none}
+.citation-tools .search-box input::placeholder{color:#929d92;opacity:1}
+.citation-section{padding-top:25px}
+.citation-feed{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;width:100%}
+.citation-card{border-radius:18px;border:1px solid var(--line);box-shadow:0 8px 25px #173d2b08;position:relative;transition:transform .25s,box-shadow .25s,border-color .25s}
+.citation-card:before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:4px;border-radius:0 5px 5px 0;background:var(--sage)}
+.citation-card:hover{transform:translateY(-3px);border-color:#b9c9b3;box-shadow:var(--shadow)}
+.citation-card .catalogue-content{position:relative;display:block;padding:25px 30px;min-height:170px}
+.citation-card-header{position:relative;z-index:1}
+.citation-row{position:absolute;left:30px;right:70px;top:50%;transform:translateY(-50%);display:flex;flex-wrap:wrap;gap:10px;margin:0}
+.citation-card-footer{position:absolute;right:30px;bottom:20px}
+.citation-card .catalogue-id{display:inline-flex;align-items:center;justify-content:center}
+.citation-card-header{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.citation-card-header h3{font-size:1.35rem;color:var(--forest);margin:0}
+.citation-tree-link{width:36px;height:36px}
+.citation-tree-link svg{width:18px;height:18px}
+.citation-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.citation-row .catalogue-link{display:inline-flex;align-items:center;padding:9px 15px;font-size:max(15px,.9rem);border-radius:30px;background:#edf2e9;color:var(--forest);transition:background .2s,transform .2s}
+.citation-row .catalogue-link:hover{background:#dfe9d8;text-decoration:none;transform:translateY(-2px)}
+.citation-card-footer{display:flex;justify-content:flex-end}
+.citation-card .catalogue-id{background:var(--ivory);padding:7px 12px;border-radius:30px}
+@media(max-width:700px){.citation-card .catalogue-content{padding:22px 22px 22px 26px}.citation-tools{padding-inline:5%}}
+
+@media(max-width:700px){
+  .citation-card .catalogue-content{min-height:185px}
+  .citation-row{left:25px;right:25px;top:58%;transform:translateY(-50%);gap:8px}
+  .citation-card-footer{right:22px;bottom:12px}
+}

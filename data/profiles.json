@@ -1,0 +1,149 @@
+{
+  "groups": [
+    {
+      "name": "Field Explorers",
+      "members": [
+        {
+          "name": "Muy Heang Lim",
+          "role": "Field Explorer",
+          "image": "image/pictures/muyheang.png"
+        },
+        {
+          "name": "Yabrosit Khem",
+          "role": "Field Explorer",
+          "image": "image/pictures/brosit.png"
+        },
+        {
+          "name": "Hok Senglong Loat",
+          "role": "Field Explorer",
+          "image": "image/pictures/sengseng.png"
+        },
+        {
+          "name": "Sreytoich Run",
+          "role": "Field Explorer",
+          "image": "image/pictures/sreytoich.png"
+        },
+        {
+          "name": "Jaennary Seyha",
+          "role": "Field Explorer",
+          "image": "image/pictures/nare.png"
+        }
+      ]
+    },
+    {
+      "name": "Researchers",
+      "members": [
+        {
+          "name": "Sott Nisa Sem",
+          "role": "Researcher/Writer",
+          "image": "image/pictures/insa.png"
+        },
+        {
+          "name": "Chan Mony Vachana Thy",
+          "role": "Researcher/Writer",
+          "image": "image/pictures/vach.png"
+        },
+        {
+          "name": "Sokmeas Hon",
+          "role": "Researcher/Writer",
+          "image": "image/pictures/sokmeas.png"
+        },
+        {
+          "name": "Sam",
+          "role": "Researcher",
+          "image": "image/pictures/pisey.png"
+        }
+      ]
+    },
+    {
+      "name": "Taggers",
+      "members": [
+        {
+          "name": "Kiheng San",
+          "role": "Designer/Tagger",
+          "image": "image/pictures/kiheng.png"
+        },
+        {
+          "name": "Hong Vutty Ly",
+          "role": "Designer/Tagger",
+          "image": "image/pictures/vutty.png"
+        },
+        {
+          "name": "Chanry Buey",
+          "role": "Designer/Tagger",
+          "image": "image/pictures/chanry.png"
+        },
+        {
+          "name": "Sokunneath Ungchetha",
+          "role": "Designer/Tagger",
+          "image": "image/pictures/neath.png"
+        },
+        {
+          "name": "Kanitta Yi",
+          "role": "Designer/Tagger",
+          "image": "image/pictures/kan.png"
+        }
+      ]
+    },
+    {
+      "name": "Mappers",
+      "members": [
+        {
+          "name": "Reaksmey Loeun",
+          "role": "Designer/Mapper",
+          "image": "image/pictures/meymey.png"
+        },
+        {
+          "name": "Gau Kannika Soatsan",
+          "role": "Designer/Mapper",
+          "image": "image/pictures/nika.png"
+        },
+        {
+          "name": "Tetvannnita Sear",
+          "role": "Designer/Mapper",
+          "image": "image/pictures/inta.png"
+        },
+        {
+          "name": "Sodanet Sokha",
+          "role": "Designer/Mapper",
+          "image": "image/pictures/danet.png"
+        }
+      ]
+    },
+    {
+      "name": "Curation & Installation",
+      "members": [
+        {
+          "name": "Sopa Rayut Soat",
+          "role": "Curator/Installer",
+          "image": "image/pictures/yuth.png"
+        },
+        {
+          "name": "Kanya",
+          "role": "Curator/Installer",
+          "image": "image/pictures/prez.png"
+        },
+        {
+          "name": "Meyta Taen",
+          "role": "Curator/Installer",
+          "image": "image/pictures/meyta.png"
+        },
+        {
+          "name": "Soma Voattey Vang",
+          "role": "Curator/Installer",
+          "image": "image/pictures/tey.png"
+        }
+      ]
+    },
+    {
+      "name": "Web Development",
+      "members": [
+        {
+          "name": "Lising Suy",
+          "role": "Web Developer",
+          "image": "image/pictures/nox.png"
+        }
+      ]
+    }
+  ]
+}

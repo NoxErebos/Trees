@@ -1,0 +1,89 @@
+.map-section{padding-top:55px}.map-intro{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:25px}.map-intro h2{font-size:clamp(1.8rem,3vw,2.6rem);color:var(--forest);margin-bottom:8px}.map-intro p{max-width:670px;font-size:max(15px,.9rem)}.map-controls{display:flex;gap:7px;flex-shrink:0}.map-controls button{border:1px solid var(--line);background:#fff;color:var(--forest);height:42px;min-width:42px;border-radius:12px;font-weight:700;transition:background .2s}.map-controls button:hover{background:var(--mist)}.map-controls #zoom-reset{padding:0 14px;font-size:max(15px,.75rem)}.map-frame{background:#fff;padding:14px;border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);overflow:hidden}.map-viewport{width:100%;max-height:900px;overflow:auto;position:relative;border-radius:14px;background:#e7eddf;cursor:grab;touch-action:pan-x pan-y}.map-viewport.dragging{cursor:grabbing}.map-stage{position:relative;width:min(100%,760px);margin:0 auto;transform-origin:top center;transition:transform .25s ease}.campus-map-image{width:100%;height:auto;user-select:none;-webkit-user-drag:none}.tree-markers{position:absolute;inset:0}.tree-marker{position:absolute;transform:translate(-50%,-50%);width:clamp(19px,2.3vw,30px);height:clamp(19px,2.3vw,30px);border-radius:50%;display:grid;place-items:center;color:transparent;background:transparent;border:2px solid transparent;font-size:0;z-index:3;transition:background .2s,border .2s,box-shadow .2s;outline:none}.tree-marker:hover,.tree-marker:focus-visible{background:#173d2b30;border-color:#fff;box-shadow:0 0 0 5px #173d2b35;width:34px;height:34px}.tree-marker:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.tree-marker::after{content:attr(data-title);position:absolute;left:50%;bottom:calc(100% + 9px);transform:translate(-50%,5px);background:var(--forest);color:#fff;padding:7px 10px;border-radius:7px;font-size:max(15px,11px);white-space:nowrap;opacity:0;pointer-events:none;transition:.2s}.tree-marker:hover::after,.tree-marker:focus-visible::after{opacity:1;transform:translate(-50%,0)}.map-caption{display:flex;align-items:center;gap:10px;padding:17px 5px;color:var(--muted);font-size:max(15px,.8rem)}.map-legend-dot{width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px #c69b5530}.map-caption-note{margin-left:auto;color:#8a968b}
+@media(max-width:650px){.map-intro{align-items:flex-start;flex-direction:column}.map-frame{padding:7px;border-radius:16px}.map-viewport{max-height:75vh}.map-stage{width:100%;min-width:500px}.map-caption{align-items:flex-start;flex-wrap:wrap}.map-caption-note{margin-left:0;width:100%}}
+.tree-marker.selected-marker{background:#173d2b30;border:2px solid #fff;box-shadow:0 0 0 6px #c69b5570}
+
+
+/* Brief arrival pulse makes the selected campus location easy to identify. */
+.tree-marker.marker-arrival {
+  background: #c69b55 !important;
+  border: 2px solid #fff !important;
+  box-shadow: 0 0 0 7px #c69b5570, 0 0 0 15px #c69b5530 !important;
+  animation: marker-arrival-pulse .65s ease-in-out 2;
+}
+@keyframes marker-arrival-pulse {
+  0%, 100% { box-shadow: 0 0 0 7px #c69b5570, 0 0 0 15px #c69b5530; }
+  50% { box-shadow: 0 0 0 11px #c69b5580, 0 0 0 23px #c69b5520; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tree-marker.marker-arrival { animation: none; }
+}
+
+
+/* Strong, persistent selection state for markers opened from the catalogue
+   or citations page. The gold center remains visible after the arrival pulse. */
+.tree-marker.selected-marker {
+  width: 30px;
+  height: 30px;
+  background: #c69b55 !important;
+  border: 3px solid #fff !important;
+  box-shadow: 0 0 0 5px rgba(198,155,85,.42),
+              0 3px 12px rgba(23,61,43,.35) !important;
+  z-index: 8;
+}
+.tree-marker.selected-marker::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #173d2b;
+  box-shadow: 0 0 0 2px rgba(255,255,255,.8);
+}
+.tree-marker.selected-marker::after {
+  opacity: 1;
+  transform: translate(-50%,0);
+  bottom: calc(100% + 12px);
+  z-index: 9;
+  font-weight: 700;
+}
+.tree-marker.marker-arrival {
+  animation: marker-arrival-pulse .65s ease-in-out 3;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tree-marker.marker-arrival { animation: none; }
+}
+
+
+/* Selected marker state used by incoming tree links from Trees and Citations. */
+.tree-marker.is-selected,
+.tree-marker.selected-marker {
+  width: 32px !important;
+  height: 32px !important;
+  background: #c69b55 !important;
+  border: 3px solid #fff !important;
+  box-shadow: 0 0 0 6px rgba(198,155,85,.55),
+              0 4px 14px rgba(23,61,43,.4) !important;
+  z-index: 20 !important;
+}
+.tree-marker.is-selected::before,
+.tree-marker.selected-marker::before {
+  content: "";
+  display: block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #173d2b;
+  box-shadow: 0 0 0 2px #fff;
+}
+.tree-marker.is-selected::after,
+.tree-marker.selected-marker::after {
+  opacity: 1 !important;
+  transform: translate(-50%,0) !important;
+  z-index: 21;
+  font-weight: 700;
+}
+.tree-marker.marker-arrival {
+  animation: marker-arrival-pulse .65s ease-in-out 3;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tree-marker.marker-arrival { animation: none; }
+}
